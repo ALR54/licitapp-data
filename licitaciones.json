@@ -1,0 +1,52 @@
+[
+  {
+    "titulo": "Construcción de Escuela Primaria N°12",
+    "descripcion": "Obra de construcción de 8 aulas, dirección y SUM",
+    "fecha": "2025-08-15"
+  },
+  {
+    "titulo": "Pavimentación Av. San Martín",
+    "descripcion": "Pavimento de hormigón H30 sobre 12 cuadras",
+    "fecha": "2025-09-01"
+  },
+  {
+    "titulo": "Reparación de red de agua potable",
+    "descripcion": "Recambio de 1500 metros de cañerías",
+    "fecha": "2025-09-10"
+  },
+  {
+    "titulo": "Ampliación Hospital Municipal",
+    "descripcion": "Construcción de nueva guardia y consultorios externos",
+    "fecha": "2025-09-20"
+  },
+  {
+    "titulo": "Repavimentación Ruta Provincial 65",
+    "descripcion": "Repavimentación de 35 km entre localidades",
+    "fecha": "2025-10-01"
+  },
+  {
+    "titulo": "Centro Cultural en Barrio Norte",
+    "descripcion": "Edificio de 3 plantas con auditorio y sala de exposiciones",
+    "fecha": "2025-10-15"
+  },
+  {
+    "titulo": "Saneamiento Pluvial Zona Sur",
+    "descripcion": "Ejecución de desagües pluviales y sumideros",
+    "fecha": "2025-10-25"
+  },
+  {
+    "titulo": "Construcción de 20 Viviendas Sociales",
+    "descripcion": "Programa provincial de viviendas con financiamiento BID",
+    "fecha": "2025-11-05"
+  },
+  {
+    "titulo": "Iluminación LED en Espacios Públicos",
+    "descripcion": "Colocación de luminarias LED en plazas y paseos",
+    "fecha": "2025-11-20"
+  },
+  {
+    "titulo": "Restauración de Edificio Histórico",
+    "descripcion": "Obra de preservación y restauración estructural",
+    "fecha": "2025-12-01"
+  }
+]
